@@ -24,3 +24,5 @@ cmake_install.cmake
 # Local generated build directories
 /build-local/
 /Vendor/mailcore2/build/
+Testing/Temporary/CTestCostData.txt
+Testing/Temporary/LastTest.log
